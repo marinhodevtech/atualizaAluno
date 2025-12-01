@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciamento de Alunos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gerenciamento de Alunos</h1>
+        
+        <form id="form-aluno">
+            <input type="hidden" id="aluno-id">
+            <div class="form-group">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" required>
+            </div>
+            <div class="form-group">
+                <label for="idade">Idade:</label>
+                <input type="number" id="idade" required>
+            </div>
+            <div class="form-group">
+                <label for="curso">Curso:</label>
+                <input type="text" id="curso" required>
+            </div>
+            <div class="form-actions">
+                <button type="submit" id="btn-salvar">Adicionar Aluno</button>
+                <button type="button" id="btn-cancelar" style="display: none;">Cancelar Edição</button>
+            </div>
+        </form>
+
+        <h2>Lista de Alunos</h2>
+        <ul id="lista-alunos">
+            <!-- Alunos serão carregados aqui -->
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
